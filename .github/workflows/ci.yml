@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  host-tests:
+    name: Unit tests and scenario (g++)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and run
+        run: bash host/build.sh --scenario
+
+  firmware:
+    name: Compile firmware (${{ matrix.board }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - board: UNO R4 Minima (FULL)
+            fqbn: arduino:renesas_uno:minima
+            platform: arduino:renesas_uno
+          - board: UNO R3 (LITE)
+            fqbn: arduino:avr:uno
+            platform: arduino:avr
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/compile-sketches@v1
+        with:
+          fqbn: ${{ matrix.fqbn }}
+          platforms: |
+            - name: ${{ matrix.platform }}
+          sketch-paths: |
+            - firmware/SmartExtensionBoard
