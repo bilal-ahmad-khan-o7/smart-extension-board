@@ -72,7 +72,7 @@ struct Settings {
   void set(uint8_t f, bool on) { flags = on ? (flags | f) : (flags & ~f); }
 };
 
-/** Factory defaults: the 4-socket demonstration board described in docs/. */
+/** Factory defaults: the 4-socket demonstration board described in docs/hardware.md. */
 void loadDefaultSettings(Settings& s);
 
 /** Reset priority and flags of one socket to the defaults of its appliance class. */

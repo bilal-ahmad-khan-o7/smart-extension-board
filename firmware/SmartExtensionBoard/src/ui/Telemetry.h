@@ -1,6 +1,6 @@
 /**
  * @file Telemetry.h
- * @brief One JSON object per line on the serial port, for tools/live_monitor.py.
+ * @brief One JSON object per line on the serial port, for logging or plotting on a PC.
  *
  *   {"t":123.4,"i":0.823,"b":1.00,"v":12.0,"lv":0,"h":0.00,"src":0,"tb":3,
  *    "sim":0,"st":[4,4,6,4],"d":[0.15,0.00,0.35,0.30],"wh":3.21}

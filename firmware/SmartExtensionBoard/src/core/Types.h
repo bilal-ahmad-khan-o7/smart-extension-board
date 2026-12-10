@@ -4,7 +4,7 @@
  *
  * Everything under core/ is plain C++11 with no Arduino dependency, so the
  * load-management logic can be compiled and unit-tested on a PC
- * (see test/ at the repository root).
+ * (see host/ at the repository root).
  */
 #pragma once
 

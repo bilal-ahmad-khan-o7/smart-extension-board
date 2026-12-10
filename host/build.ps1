@@ -1,6 +1,6 @@
 # Builds and runs the host-side unit tests (and the scenario simulator) with any g++.
 #   powershell -ExecutionPolicy Bypass -File host\build.ps1
-#   powershell -ExecutionPolicy Bypass -File host\build.ps1 -Scenario   # also writes docs/img data
+#   powershell -ExecutionPolicy Bypass -File host\build.ps1 -Scenario   # also runs the evening scenario (build/evening_scenario.csv)
 param([switch]$Scenario)
 
 $ErrorActionPreference = 'Stop'

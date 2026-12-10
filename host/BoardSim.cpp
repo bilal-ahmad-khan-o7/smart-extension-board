@@ -1,5 +1,7 @@
 #include "BoardSim.h"
 
+#include <cstddef>
+
 namespace sim {
 
 BoardSim::BoardSim() : lm(log) {
@@ -81,7 +83,7 @@ std::vector<sxb::Event> BoardSim::eventsOf(sxb::EventType t) const {
 }
 
 int BoardSim::firstEvent(sxb::EventType t, uint32_t fromMs, uint8_t socket) const {
-  for (size_t i = 0; i < events.size(); ++i) {
+  for (std::size_t i = 0; i < events.size(); ++i) {
     const auto& e = events[i];
     if (e.type != t || e.timeMs < fromMs) continue;
     if (socket != sxb::kNoSocket && e.socket != socket) continue;

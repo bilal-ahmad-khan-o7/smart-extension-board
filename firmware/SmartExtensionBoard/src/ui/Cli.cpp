@@ -632,7 +632,7 @@ SXB_COMMAND(sim, "sim", "[<n>|extra <amps> | off]", "virtual loads for demonstra
 #if !SXB_LITE
 SXB_COMMAND(log, "log", "", "recent events")
 #endif
-SXB_COMMAND(telemetry, "telemetry", "on|off", "JSON stream for tools/live_monitor.py")
+SXB_COMMAND(telemetry, "telemetry", "on|off", "JSON telemetry stream")
 #if !SXB_LITE
 SXB_COMMAND(buzzer, "buzzer", "on|off", "audible alarms")
 #endif

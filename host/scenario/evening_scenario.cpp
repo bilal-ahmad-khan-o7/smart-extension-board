@@ -1,5 +1,5 @@
 // Runs the real firmware core through a scripted "Indian evening" on the
-// simulated board and writes a CSV trace (plotted by tools/plot_scenario.py).
+// simulated board and writes a CSV trace (plotted in docs/img/evening_scenario.drawio.svg).
 //
 // Demo time-scale x10, grid budget 1.0 A, inverter budget 0.6 A.
 //   0 s   mains returns after a power cut: soft start, fridge waits 18 s

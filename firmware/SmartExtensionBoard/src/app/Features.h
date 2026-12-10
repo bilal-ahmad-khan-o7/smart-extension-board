@@ -12,8 +12,8 @@
  *
  *   LITE (selected automatically on Arduino UNO R3 / ATmega328P)
  *     No LCD or RTC (set the clock with `time`), and a smaller console.
- *     Buzzer, button, relay LEDs, event log and JSON telemetry
- *     (tools/live_monitor.py) remain, so the board is still fully demonstrable.
+ *     Buzzer, button, relay LEDs, event log and JSON telemetry remain,
+ *     so the board is still fully demonstrable.
  *
  * Force a profile by defining SXB_LITE to 0 or 1 before this header is included.
  */
