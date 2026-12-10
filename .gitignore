@@ -1,0 +1,14 @@
+# host-side build output (unit_tests, evening_scenario and its CSV)
+host/build/
+*.exe
+*.o
+# Arduino IDE / arduino-cli build folders
+build/
+firmware/**/build/
+# editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+__pycache__/
