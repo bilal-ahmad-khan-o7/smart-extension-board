@@ -24,12 +24,12 @@ An Arduino UNO R4 (Minima or WiFi), an ACS712 current sensor in series with all 
 | Build profile | Board | What it includes |
 |---|---|---|
 | **FULL** (default) | Arduino UNO R4 Minima / WiFi | everything: LCD, RTC, full console, optional AC-RMS sensing |
-| **LITE** (automatic) | Arduino UNO R3 (ATmega328P) | the same control core; no LCD or RTC, a smaller console (32 KB flash, 2 KB RAM) |
+| LITE (automatic) | Arduino UNO R3 (ATmega328P) | **does not currently compile.** Meant to run the same control core without the LCD, RTC and part of the console, within 32 KB of flash and 2 KB of RAM |
 
 ## Getting started
 
 1. Open `firmware/SmartExtensionBoard/SmartExtensionBoard.ino` in the Arduino IDE. No extra libraries are needed: the LCD and RTC drivers are part of the project.
-2. Select the board (UNO R4 Minima, UNO R4 WiFi or UNO R3) and upload.
+2. Select the board (UNO R4 Minima or UNO R4 WiFi) and upload.
 3. Open the Serial Monitor at **115200 baud** with **Newline**, and type `help`.
 
 The board starts at demo speed (`speed 10`: policy timers run 10 times faster, so a 3-minute fridge delay takes 18 s). Use `speed 1` for real time, and `save` to keep changes in EEPROM.

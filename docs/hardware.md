@@ -8,7 +8,7 @@ The demonstration board is a **low-voltage (12 V DC) working model**: four 12 V 
 
 | Part | Notes |
 |---|---|
-| Arduino UNO R4 Minima or UNO R4 WiFi | the reference board (FULL build). An UNO R3 also works, with the LITE build. |
+| Arduino UNO R4 Minima or UNO R4 WiFi | the supported board (FULL build). The UNO R3's LITE build does not currently compile. |
 | ACS712 current sensor module, 5 A (ACS712-05B) | in series with all sockets, so it measures the board's total current. The 20 A and 30 A versions work too: `cal sensor 20` or `cal sensor 30`. |
 | 4-channel relay module | one channel per socket. The tested module energises on HIGH; for a module marked "low level trigger" set `kRelayActiveHigh = false`. |
 | 16x2 LCD with a PCF8574 I2C backpack | addresses 0x27 and 0x3F are both probed. FULL build only. |

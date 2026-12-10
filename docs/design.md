@@ -6,7 +6,7 @@
 
 - **Wiring vs behaviour.** How the board is wired lives in `app/BoardConfig.h` and needs a recompile. How it behaves (budgets, sockets, priorities, Time-of-Day windows) lives in `core/Settings`, is edited over the serial console, and is saved to EEPROM with a CRC-16.
 - **A portable core.** `core/` is plain C++ with no Arduino dependency. The same sources are compiled on a PC in `host/`, around a simulated board, for the unit tests and the evening scenario.
-- **Build profiles.** `app/Features.h` selects FULL on the UNO R4 and LITE on the UNO R3. The control core is identical in both; LITE drops the LCD, the RTC and part of the console to fit 32 KB of flash and 2 KB of RAM.
+- **Build profiles.** `app/Features.h` selects FULL on the UNO R4 and LITE on the UNO R3. The control core is identical in both; LITE drops the LCD, the RTC and part of the console, aiming at the R3's 32 KB of flash and 2 KB of RAM. The LITE build does not currently compile, so the UNO R4 is the supported board.
 - **The sketch is tiny.** `SmartExtensionBoard.ino` only calls `App::setup()` and `App::loop()`.
 
 ## The control step
